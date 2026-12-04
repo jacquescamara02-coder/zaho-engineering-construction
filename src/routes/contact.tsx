@@ -23,7 +23,7 @@ export const Route = createFileRoute("/contact")({
 function Contact() {
   return (
     <>
-      <PageHero eyebrow="Contact" title="Parlons de votre projet" text="Décrivez votre besoin, notre équipe vous répond rapidement avec une première analyse." img={IMAGES.controle.url} />
+      <PageHero eyebrow="Contact" title="Parlons de votre projet" text="Décrivez votre besoin, notre équipe vous répond rapidement avec une première analyse." img={IMAGES.contactMeeting.url} />
       <section className="bg-secondary py-24">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[1fr_1.6fr] lg:px-8">
           <Reveal>

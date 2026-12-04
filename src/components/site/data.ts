@@ -4,6 +4,18 @@ import controle from "@/assets/controle.jpg.asset.json";
 import assainissement from "@/assets/assainissement.jpg.asset.json";
 import logements from "@/assets/logements.jpg.asset.json";
 import hero from "@/assets/hero.jpg.asset.json";
+import about_office from "@/assets/about-office.jpg.asset.json";
+import about_building from "@/assets/about-building.jpg.asset.json";
+import services_aerial from "@/assets/services-aerial.jpg.asset.json";
+import contact_meeting from "@/assets/contact-meeting.jpg.asset.json";
+import svc_etudes from "@/assets/svc-etudes.jpg.asset.json";
+import svc_realisation from "@/assets/svc-realisation.jpg.asset.json";
+import svc_controle from "@/assets/svc-controle.jpg.asset.json";
+import svc_immobilier from "@/assets/svc-immobilier.jpg.asset.json";
+import svc_automobile from "@/assets/svc-automobile.jpg.asset.json";
+import svc_environnement from "@/assets/svc-environnement.jpg.asset.json";
+import svc_btp from "@/assets/svc-btp.jpg.asset.json";
+import svc_assainissement from "@/assets/svc-assainissement.jpg.asset.json";
 
 export const COMPANY = {
   name: "ZAHO INGÉNIERIE & CONSTRUCTION",
@@ -15,17 +27,17 @@ export const COMPANY = {
   tagline: "Construire avec expertise, bâtir pour l'avenir.",
 };
 
-export const IMAGES = { etudes, ouvrage, controle, assainissement, logements, hero };
+export const IMAGES = { etudes, ouvrage, controle, assainissement, logements, hero, aboutOffice: about_office, aboutBuilding: about_building, servicesAerial: services_aerial, contactMeeting: contact_meeting };
 
 export const SERVICES = [
-  { slug: "etudes", title: "Études techniques", img: etudes.url, desc: "Études de faisabilité, conception structurelle, plans d'exécution et notes de calcul conformes aux normes en vigueur." },
-  { slug: "realisation", title: "Réalisation", img: logements.url, desc: "Construction de bâtiments clés en main, du terrassement à la livraison, avec un pilotage rigoureux des coûts et délais." },
-  { slug: "controle", title: "Contrôle", img: controle.url, desc: "Contrôle technique, suivi de chantier et essais de matériaux pour garantir la qualité et la sécurité des ouvrages." },
-  { slug: "expertise-immobiliere", title: "Expertise immobilière, industrielle et bâtiment", img: hero.url, desc: "Évaluation de biens, diagnostic de pathologies du bâti et expertise d'installations industrielles." },
-  { slug: "expertise-automobile", title: "Expertise automobile et industrielle", img: controle.url, desc: "Évaluation de véhicules et d'équipements, expertise après sinistre et rapports pour assurances et tribunaux." },
-  { slug: "audit-environnemental", title: "Audit environnemental", img: assainissement.url, desc: "Études d'impact, audits de conformité et plans de gestion environnementale et sociale." },
-  { slug: "btp-ouvrage-art", title: "BTP et ouvrages d'art", img: ouvrage.url, desc: "Ponts, dalots, voiries et ouvrages hydrauliques conçus et réalisés pour durer." },
-  { slug: "assainissement", title: "Assainissement", img: assainissement.url, desc: "Réseaux de drainage, caniveaux, collecte des eaux usées et pluviales pour des villes plus saines." },
+  { slug: "etudes", title: "Études techniques", img: etudes.url, detailImg: svc_etudes.url, desc: "Études de faisabilité, conception structurelle, plans d'exécution et notes de calcul conformes aux normes en vigueur." },
+  { slug: "realisation", title: "Réalisation", img: logements.url, detailImg: svc_realisation.url, desc: "Construction de bâtiments clés en main, du terrassement à la livraison, avec un pilotage rigoureux des coûts et délais." },
+  { slug: "controle", title: "Contrôle", img: controle.url, detailImg: svc_controle.url, desc: "Contrôle technique, suivi de chantier et essais de matériaux pour garantir la qualité et la sécurité des ouvrages." },
+  { slug: "expertise-immobiliere", title: "Expertise immobilière, industrielle et bâtiment", img: hero.url, detailImg: svc_immobilier.url, desc: "Évaluation de biens, diagnostic de pathologies du bâti et expertise d'installations industrielles." },
+  { slug: "expertise-automobile", title: "Expertise automobile et industrielle", img: controle.url, detailImg: svc_automobile.url, desc: "Évaluation de véhicules et d'équipements, expertise après sinistre et rapports pour assurances et tribunaux." },
+  { slug: "audit-environnemental", title: "Audit environnemental", img: assainissement.url, detailImg: svc_environnement.url, desc: "Études d'impact, audits de conformité et plans de gestion environnementale et sociale." },
+  { slug: "btp-ouvrage-art", title: "BTP et ouvrages d'art", img: ouvrage.url, detailImg: svc_btp.url, desc: "Ponts, dalots, voiries et ouvrages hydrauliques conçus et réalisés pour durer." },
+  { slug: "assainissement", title: "Assainissement", img: assainissement.url, detailImg: svc_assainissement.url, desc: "Réseaux de drainage, caniveaux, collecte des eaux usées et pluviales pour des villes plus saines." },
 ];
 
 export const FAQS = [

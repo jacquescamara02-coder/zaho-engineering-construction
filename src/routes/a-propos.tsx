@@ -21,7 +21,7 @@ export const Route = createFileRoute("/a-propos")({
 function About() {
   return (
     <>
-      <PageHero eyebrow="À propos" title="L'ingénierie au service de vos ambitions" text="ZAHO INGÉNIERIE & CONSTRUCTION (ZIC) SARL accompagne particuliers, entreprises et institutions dans la conception et la réalisation d'ouvrages fiables." img={IMAGES.etudes.url} />
+      <PageHero eyebrow="À propos" title="L'ingénierie au service de vos ambitions" text="ZAHO INGÉNIERIE & CONSTRUCTION (ZIC) SARL accompagne particuliers, entreprises et institutions dans la conception et la réalisation d'ouvrages fiables." img={IMAGES.aboutOffice.url} />
       <section className="py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-16 px-5 lg:grid-cols-2 lg:px-8">
           <Reveal>
@@ -35,7 +35,7 @@ function About() {
               ))}
             </div>
           </Reveal>
-          <Reveal delay={100}><img src={IMAGES.logements.url} alt="Logements réalisés" loading="lazy" className="rounded-lg shadow-xl" /></Reveal>
+          <Reveal delay={100}><img src={IMAGES.aboutBuilding.url} alt="Logements réalisés" loading="lazy" className="rounded-lg shadow-xl" /></Reveal>
         </div>
       </section>
       <section className="bg-secondary py-24">

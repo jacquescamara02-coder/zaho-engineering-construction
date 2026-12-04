@@ -22,14 +22,14 @@ export const Route = createFileRoute("/services")({
 function Services() {
   return (
     <>
-      <PageHero eyebrow="Nos services" title="Huit expertises au service de vos projets" text="Nous intervenons sur l'ensemble du cycle de vie de vos ouvrages, de l'étude à l'expertise." img={IMAGES.ouvrage.url} />
+      <PageHero eyebrow="Nos services" title="Huit expertises au service de vos projets" text="Nous intervenons sur l'ensemble du cycle de vie de vos ouvrages, de l'étude à l'expertise." img={IMAGES.servicesAerial.url} />
       <section className="py-24">
         <div className="mx-auto max-w-7xl space-y-24 px-5 lg:px-8">
           {SERVICES.map((s, i) => (
             <Reveal key={s.slug}>
               <div className="grid items-center gap-12 lg:grid-cols-2">
                 <div className={i % 2 ? "lg:order-2" : ""}>
-                  <div className="overflow-hidden rounded-lg"><img src={s.img} alt={s.title} loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-700 hover:scale-105" /></div>
+                  <div className="overflow-hidden rounded-lg"><img src={s.detailImg} alt={s.title} loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-700 hover:scale-105" /></div>
                 </div>
                 <div>
                   <p className="font-display text-5xl font-bold text-accent/40">0{i + 1}</p>
